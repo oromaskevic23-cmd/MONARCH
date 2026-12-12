@@ -1,8 +1,18 @@
-# 💎 MONARCH
+<div align="center">
 
-**Digital token within the CRYPTO IMPERIAL Ecosystem**
+# 💎 M O N A R C H
+
+### CRYPTO IMPERIAL ECOSYSTEM
+
+**Digital token project · Public documentation · Verifiable identity**
 
 Founder · Owner · CEO: **Alexander Romaskevich**
+
+[Presentation page (source)](index.html) · [Contract verification](docs/CONTRACT-VERIFICATION.md) · [Founder profile](https://github.com/oromaskevic23-cmd)
+
+</div>
+
+---
 
 ## Project identity
 

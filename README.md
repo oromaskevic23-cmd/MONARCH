@@ -1,6 +1,8 @@
 <div align="center">
 
-# 💎 M O N A R C H
+# M O N A R C H
+
+<img src="assets/monarch-ai.png" alt="Gold MONARCH AI coin" width="420">
 
 ### CRYPTO IMPERIAL ECOSYSTEM
 

@@ -2,7 +2,9 @@
 
 # M O N A R C H
 
-<img src="assets/monarch-ai.png" alt="Gold MONARCH AI coin" width="420">
+<img src="assets/monarch-ai.png" alt="MONARCH AI-inspired gold emblem with circuit traces" width="420">
+
+*MONARCH · AI-inspired emblem.*
 
 ### CRYPTO IMPERIAL ECOSYSTEM
 
@@ -19,6 +21,8 @@ Founder · Owner · CEO: **Alexander Romaskevich**
 ## Project identity
 
 MONARCH is a digital-token project within the CRYPTO IMPERIAL Ecosystem. This repository is its public documentation entry point and is intended to provide consistent project information and verifiable references.
+
+The AI-inspired emblem expresses the project's design identity. Potential AI integration is an architectural direction, not a claim of implemented AI functionality. This repository does not establish that the token incorporates or operates an AI system.
 
 | Field | Value |
 | --- | --- |

@@ -51,3 +51,6 @@ Never disclose a wallet seed phrase, private key, or recovery code. Independentl
 No market price, liquidity, exchange listing, audit, revenue, or return is asserted by this repository without supporting evidence. This repository does not contain an offer to purchase tokens or a promise of financial returns.
 
 **MONARCH · CRYPTO IMPERIAL Ecosystem**
+
+
+[Founder declaration and contribution provenance](AUTHORS.md).
